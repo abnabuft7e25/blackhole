@@ -155,7 +155,7 @@ public final class BlackHole {
 			double dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
 
 			if (dist < CORE_RADIUS + 1.0) {
-				h.level.sendParticles(ParticleTypes.FLASH, d.x, d.y, d.z, 1, 0, 0, 0, 0);
+				h.level.sendParticles(ParticleTypes.EXPLOSION, d.x, d.y, d.z, 1, 0, 0, 0, 0);
 				h.level.sendParticles(ParticleTypes.END_ROD, d.x, d.y, d.z, 4, 0.2, 0.2, 0.2, 0.05);
 				it.remove();
 				continue;
